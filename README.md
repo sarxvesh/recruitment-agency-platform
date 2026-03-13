@@ -165,14 +165,11 @@ This will create the initial admin user for the system.
 
 ## 📸 Screenshots
 
-Screenshots of the application can be added inside the `docs/` folder.
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png.png)
 
-Example:
-
-```
-docs/screenshots/dashboard.png
-docs/screenshots/jobs.png
-```
+### Contact
+![Contact](docs/screenshots/contact.png.png)
 
 ---
 
