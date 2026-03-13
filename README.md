@@ -166,10 +166,10 @@ This will create the initial admin user for the system.
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](docs/screenshots/dashboard.png.png)
+![Dashboard](docs/screenshots/dashboard.png)
 
 ### Contact
-![Contact](docs/screenshots/contact.png.png)
+![Contact](docs/screenshots/contact.png)
 
 ---
 
