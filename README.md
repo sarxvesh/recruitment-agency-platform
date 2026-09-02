@@ -8,7 +8,7 @@ The project is built with a **React + Vite frontend** and a **Node.js + Express 
 
 ## 🌐 Live Preview
 
-> Deployment links will be added after the application is deployed.
+> **Note**: This application was built as an academic project and is not currently hosted live. Please follow the instructions below to run it locally.
 
 ---
 
@@ -42,7 +42,7 @@ The project is built with a **React + Vite frontend** and a **Node.js + Express 
 ## 📁 Project Structure
 
 ```
-ssm-project/
+recruitment-agency-platform/
 ├── client/          # React + Vite frontend
 │   ├── src/
 │   │   ├── components/
@@ -78,8 +78,8 @@ ssm-project/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sarxvesh/ssm-project.git
-cd ssm-project
+git clone https://github.com/srvshvoid/recruitment-agency-platform.git
+cd recruitment-agency-platform
 ```
 
 ---
@@ -183,4 +183,4 @@ This project is built for **educational and portfolio purposes**.
 
 **Sarvesh**
 
-GitHub: https://github.com/sarxvesh
+GitHub: https://github.com/srvshvoid
